@@ -1,5 +1,6 @@
 target/
+.env
+*.log
 .idea/
 .vscode/
-*.log
-.env
+*.iml
