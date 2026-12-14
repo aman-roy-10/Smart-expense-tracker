@@ -1,4 +1,6 @@
-# AI-Powered Smart Expense Tracker (Java + SQL + Gen AI + RAG)
+﻿# AI-Powered Smart Expense Tracker (Java + SQL + Gen AI + RAG)
+
+**Live demo:** [https://smart-expense-tracker-ophq.onrender.com](https://smart-expense-tracker-ophq.onrender.com) (free hosting, so the first load after a quiet spell can take about a minute)
 
 Built for Cognizant GenC Skill Cluster 1: Java, ANSI SQL, HTML/CSS/JavaScript, Gen AI.
 
